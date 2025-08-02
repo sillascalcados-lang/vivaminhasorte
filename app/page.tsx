@@ -153,7 +153,7 @@ export default function VibrantLotteryPromo() {
 
       {/* Top Message */}
       <div className="relative z-10 text-center py-4 px-4">
-        <p className="text-black text-xs md:text-sm max-w-4xl mx-auto font-extralight tracking-tighter leading-3">
+        <p className="text-black text-sm max-w-4xl font-sans md:text-xs font-thin tracking-tighter leading-3 mx-auto py-0 px-0 border-0 my-0">
           HOJE é sua chance de poder mudar de vida. Clique no botão abaixo para comprar seu e-book e receba de brinde as
           sequências sugeridas para a Quina geradas por IA e se torne o próximo milionário.
         </p>
@@ -162,7 +162,7 @@ export default function VibrantLotteryPromo() {
       <div className="relative z-10 min-h-screen flex flex-col items-center justify-center px-4 py-2">
         {/* Header Text */}
         <div className="text-center mb-1">
-          <h1 className="text-4xl md:text-7xl font-black text-yellow-300 mb-2 transform -rotate-2 drop-shadow-2xl shadow-xl">
+          <h1 className="text-4xl md:text-7xl font-black text-yellow-300 mb-2 transform -rotate-2 drop-shadow-2xl shadow-xl mt-[-28px]">
             SUA VIDA NOVA
           </h1>
           <h2 className="text-3xl md:text-6xl font-black text-yellow-300 transform rotate-1 drop-shadow-2xl shadow-2xl">
@@ -219,7 +219,7 @@ export default function VibrantLotteryPromo() {
 
         {/* Bottom disclaimer */}
         <div className="text-center">
-          <p className="text-black max-w-md mx-auto text-xs font-extralight">
+          <p className="text-black max-w-md mx-auto font-thin text-xs">
             * Valores meramente ilustrativos, a depender do sorteio da Caixa Econômica Federal
           </p>
         </div>
@@ -516,16 +516,16 @@ export default function VibrantLotteryPromo() {
       </footer>
 
       <style jsx>{`
-        @keyframes slide {
-          0%, 25% { transform: translateX(0%); }
-          30%, 55% { transform: translateX(-100%); }
-          60%, 85% { transform: translateX(-200%); }
-          90%, 100% { transform: translateX(-300%); }
-        }
-        .animate-slide {
-          animation: slide 8s infinite;
-        }
-      `}</style>
+      @keyframes slide {
+        0%, 25% { transform: translateX(0%); }
+        30%, 55% { transform: translateX(-100%); }
+        60%, 85% { transform: translateX(-200%); }
+        90%, 100% { transform: translateX(-300%); }
+      }
+      .animate-slide {
+        animation: slide 8s infinite;
+      }
+    `}</style>
     </div>
   )
 }
